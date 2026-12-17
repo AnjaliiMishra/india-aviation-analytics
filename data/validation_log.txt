@@ -1,0 +1,34 @@
+Validation run: 2026-12-18 00:10
+Reports checked: 10
+
+[PASS] complaints: every downloaded month is present
+[PASS] cancellations: every downloaded month is present
+[PASS] otp: every downloaded month is present
+[PASS] market_share: all 8 airlines present in every month
+[PASS] load_factor: all 8 airlines present in every month
+[PASS] complaints: all 8 airlines present in every month
+[PASS] cancellations: all 8 airlines present in every month
+[PASS] market_share: no duplicate airline-month rows
+[PASS] market_share: no blank values
+[PASS] load_factor: no duplicate airline-month rows
+[PASS] load_factor: no blank values
+[PASS] complaints: no duplicate airline-month rows
+[PASS] complaints: no blank values
+[PASS] cancellations: no duplicate airline-month rows
+[PASS] cancellations: no blank values
+[PASS] otp: no duplicate airline-month rows
+[PASS] otp: no blank values
+[PASS] market_share: market_share_pct is between 0 and 100
+[PASS] load_factor: load_factor_pct is between 0 and 100
+[PASS] cancellations: cancellation_rate_pct is between 0 and 100
+[PASS] otp: otp_pct is between 0 and 100
+[PASS] market_share: pax_lakhs is not negative
+[PASS] complaints: complaints is not negative
+[PASS] complaints: closed is not negative
+[PASS] complaints: open is not negative
+[PASS] market_share: shares add up to about 100% each month
+[PASS] complaints: closed + open = total complaints
+[WARN] complaints: DGCA's per-10k rate matches our calculation  ->  DGCA's printed rate is wrong in [(2026, 4)]; use complaints_per_10k_calc
+[PASS] market_share: no airline moves more than 5 points in a month
+
+Summary: 28 passed, 1 warnings, 0 failed
