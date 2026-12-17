@@ -1,0 +1,81 @@
+year,month,airline,pax_lakhs,market_share_pct
+2026,1,Air India Group,40.34,26.5
+2026,1,Akasa Air,7.29,4.8
+2026,1,Alliance Air,0.57,0.4
+2026,1,Fly91,0.33,0.2
+2026,1,IndiGo,97.04,63.6
+2026,1,IndiaOne Air,0.02,0.01
+2026,1,SpiceJet,5.92,3.9
+2026,1,Star Air,0.97,0.6
+2026,2,Air India Group,37.94,27.0
+2026,2,Akasa Air,6.89,4.9
+2026,2,Alliance Air,0.54,0.4
+2026,2,Fly91,0.25,0.2
+2026,2,IndiGo,88.71,63.1
+2026,2,IndiaOne Air,0.02,0.01
+2026,2,SpiceJet,5.55,3.9
+2026,2,Star Air,0.77,0.5
+2026,3,Air India Group,37.73,26.2
+2026,3,Akasa Air,7.79,5.4
+2026,3,Alliance Air,0.91,0.6
+2026,3,Fly91,0.33,0.2
+2026,3,IndiGo,91.19,63.3
+2026,3,IndiaOne Air,0.02,0.01
+2026,3,SpiceJet,5.41,3.8
+2026,3,Star Air,0.79,0.5
+2026,4,Air India Group,34.1,24.7
+2026,4,Akasa Air,7.95,5.8
+2026,4,Alliance Air,0.43,0.3
+2026,4,Fly91,0.39,0.3
+2026,4,IndiGo,89.79,65.0
+2026,4,IndiaOne Air,0.02,0.0
+2026,4,SpiceJet,4.74,3.4
+2026,4,Star Air,0.78,0.6
+2026,5,Air India Group,39.33,25.6
+2026,5,Akasa Air,8.9,5.8
+2026,5,Alliance Air,0.5,0.3
+2026,5,Fly91,0.54,0.4
+2026,5,IndiGo,99.91,64.9
+2026,5,IndiaOne Air,0.02,0.0
+2026,5,SpiceJet,3.86,2.5
+2026,5,Star Air,0.83,0.5
+2026,6,Air India Group,32.22,23.9
+2026,6,Akasa Air,8.61,6.4
+2026,6,Alliance Air,0.51,0.4
+2026,6,Fly91,0.57,0.4
+2026,6,IndiGo,89.2,66.3
+2026,6,IndiaOne Air,0.02,0.0
+2026,6,SpiceJet,2.63,1.9
+2026,6,Star Air,0.89,0.7
+2026,7,Air India Group,28.75,24.0
+2026,7,Akasa Air,6.65,5.5
+2026,7,Alliance Air,0.5,0.4
+2026,7,Fly91,0.56,0.5
+2026,7,IndiGo,80.82,67.4
+2026,7,IndiaOne Air,0.01,0.0
+2026,7,SpiceJet,1.87,1.6
+2026,7,Star Air,0.83,0.7
+2026,8,Air India Group,32.32,26.7
+2026,8,Akasa Air,6.68,5.5
+2026,8,Alliance Air,0.57,0.5
+2026,8,Fly91,0.58,0.5
+2026,8,IndiGo,78.87,65.0
+2026,8,IndiaOne Air,0.01,0.0
+2026,8,SpiceJet,1.4,1.2
+2026,8,Star Air,0.84,0.7
+2026,9,Air India Group,31.65,26.8
+2026,9,Akasa Air,6.64,5.6
+2026,9,Alliance Air,0.49,0.4
+2026,9,Fly91,0.62,0.5
+2026,9,IndiGo,77.3,65.4
+2026,9,IndiaOne Air,0.01,0.0
+2026,9,SpiceJet,0.73,0.6
+2026,9,Star Air,0.79,0.7
+2026,10,Air India Group,32.63,24.5
+2026,10,Akasa Air,8.93,6.7
+2026,10,Alliance Air,0.45,0.3
+2026,10,Fly91,0.75,0.6
+2026,10,IndiGo,88.05,66.2
+2026,10,IndiaOne Air,0.02,0.0
+2026,10,SpiceJet,1.39,1.0
+2026,10,Star Air,0.73,0.6

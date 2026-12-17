@@ -1,0 +1,25 @@
+year,month,airline,complaints,complaints_per_10k_pax,closed,open
+2026,8,Air India Group,790,2.4,783,7
+2026,8,Akasa Air,172,2.6,172,0
+2026,8,Alliance Air,289,50.5,289,0
+2026,8,Fly91,17,2.9,15,2
+2026,8,IndiGo,777,1.0,777,0
+2026,8,IndiaOne Air,0,0.0,0,0
+2026,8,SpiceJet,73,5.2,73,0
+2026,8,Star Air,14,1.7,14,0
+2026,9,Air India Group,987,3.1,978,9
+2026,9,Akasa Air,172,2.6,172,0
+2026,9,Alliance Air,371,75.1,371,0
+2026,9,Fly91,18,2.9,9,9
+2026,9,IndiGo,793,1.0,793,0
+2026,9,IndiaOne Air,0,0.0,0,0
+2026,9,SpiceJet,104,14.3,104,0
+2026,9,Star Air,21,2.7,21,0
+2026,10,Air India Group,1224,3.8,1221,3
+2026,10,Akasa Air,173,1.9,173,0
+2026,10,Alliance Air,496,109.1,496,0
+2026,10,Fly91,25,3.3,19,6
+2026,10,IndiGo,682,0.8,682,0
+2026,10,IndiaOne Air,0,0.0,0,0
+2026,10,SpiceJet,89,6.4,89,0
+2026,10,Star Air,20,2.7,20,0
