@@ -20,6 +20,10 @@ import pdfplumber
 RAW_DIR = Path("data/raw")
 CLEAN_DIR = Path("data/clean")
 
+# Some reports print a label and its number at slightly different heights.
+# A tolerance of 5 points lets pdfplumber treat them as one line (needed for April 2026).
+LINE_TOLERANCE = 5
+
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun",
           "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
@@ -139,13 +143,13 @@ def read_complaints(pdf, year, month):
     rows = []
     # Lines look like: 'Air India Group 1224 3.8 1221 3'
     pattern = re.compile(r"^([A-Za-z][A-Za-z0-9 ]+?)\s+(\d+)\s+([\d.]+)\s+(\d+)\s+(\d+)$")
-    for line in page.extract_text().splitlines():
+    for line in page.extract_text(y_tolerance=LINE_TOLERANCE).splitlines():
         match = pattern.match(line.strip())
         if match and match.group(1).strip().lower() != "total":
             rows.append({"year": year, "month": month,
                          "airline": clean_airline(match.group(1)),
                          "complaints": int(match.group(2)),
-                         "complaints_per_10k_pax": float(match.group(3)),
+                         "complaints_per_10k_reported": float(match.group(3)),
                          "closed": int(match.group(4)),
                          "open": int(match.group(5))})
     return pd.DataFrame(rows)
@@ -154,7 +158,7 @@ def read_complaints(pdf, year, month):
 def read_chart_values(pdf, keyword, start_marker, value_name, year, month):
     """Read 'Airline 12.3' lines from a bar chart's labels, between a marker and the axis."""
     page = find_page(pdf, keyword)
-    lines = page.extract_text().splitlines()
+    lines = page.extract_text(y_tolerance=LINE_TOLERANCE).splitlines()
     start = next(i for i, l in enumerate(lines) if start_marker.lower() in l.lower())
     rows = []
     pattern = re.compile(r"^([A-Za-z][A-Za-z0-9 ]+?)\s+([\d.]+)$")
@@ -201,6 +205,7 @@ def main():
                 pdf, "OTP at Ten Major Airports", "OTP at Ten Major Airports",
                 "otp_pct", year, month))
 
+    results = {}
     for name, frames in tables.items():
         df = pd.concat(frames, ignore_index=True)
         if "source_report" in df.columns:
@@ -209,7 +214,17 @@ def main():
             df = (df.sort_values("source_report")
                     .drop_duplicates(["year", "month", "airline"], keep="last")
                     .drop(columns="source_report"))
-        df = df.sort_values(["year", "month", "airline"]).reset_index(drop=True)
+        results[name] = df.sort_values(["year", "month", "airline"]).reset_index(drop=True)
+
+    # DGCA's own 'per 10,000 passengers' column is sometimes wrong (April 2026 shows
+    # passengers in lakhs instead). So we also calculate it ourselves from raw numbers:
+    # complaints / passengers x 10,000, where passengers = pax_lakhs x 100,000.
+    pax = results["market_share"][["year", "month", "airline", "pax_lakhs"]]
+    comp = results["complaints"].merge(pax, on=["year", "month", "airline"], how="left")
+    comp["complaints_per_10k_calc"] = (comp["complaints"] / (comp["pax_lakhs"] * 10)).round(2)
+    results["complaints"] = comp.drop(columns="pax_lakhs")
+
+    for name, df in results.items():
         out = CLEAN_DIR / f"{name}.csv"
         df.to_csv(out, index=False)
         print(f"  saved {out}  ({len(df)} rows)")
