@@ -1,0 +1,5 @@
+measure,load_factor_pct,otp_pct,cancellation_rate_pct,complaints_per_10k
+load_factor_pct,1.0,0.06,-0.29,-0.88
+otp_pct,0.06,1.0,-0.77,-0.06
+cancellation_rate_pct,-0.29,-0.77,1.0,0.21
+complaints_per_10k,-0.88,-0.06,0.21,1.0

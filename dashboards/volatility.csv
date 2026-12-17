@@ -1,0 +1,9 @@
+airline_name,avg_pax_lakhs,std_pax_lakhs,months,cv_pct
+SpiceJet,3.35,1.97,10,58.9
+Fly91,0.49,0.16,10,32.1
+IndiaOne Air,0.02,0.0,10,28.4
+Alliance Air,0.55,0.14,10,24.8
+Akasa Air,7.63,0.94,10,12.3
+Air India Group,34.7,3.86,10,11.1
+IndiGo,88.09,7.37,10,8.4
+Star Air,0.82,0.07,10,8.3
