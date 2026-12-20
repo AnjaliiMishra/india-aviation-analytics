@@ -136,6 +136,7 @@ Python (pandas, pdfplumber, statsmodels), SQL (SQLite), Tableau, Git
 
 See the step-by-step [build log](docs/build_log.md) for the pipeline, checks and design decisions.
 
+
 ## Author
 
 **Anjali Mishra**
@@ -143,5 +144,3 @@ B.Tech CSE (Data Science), UPES, 2026
 
 - GitHub: [AnjaliiMishra](https://github.com/AnjaliiMishra)
 - Email: anj121704@gmail.com
-
-Open to Data Analyst / BI Analyst roles.
