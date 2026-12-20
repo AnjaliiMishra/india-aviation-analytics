@@ -18,14 +18,49 @@ This project answers: **Which airlines are winning domestic passengers, is their
 - Data dictionary for every table and column (`docs/data_dictionary.md`)
 - Key findings with business recommendations
 
-## Key findings and recommendations
+## Dashboard
 
-*Coming soon. Added once the analysis is complete.*
+![Market Overview dashboard](docs/images/market_overview.png)
 
-## Data source
+## Key findings (Jan–Oct 2026)
 
-Directorate General of Civil Aviation (DGCA), India: monthly domestic traffic reports.
+**The market is consolidating around IndiGo.**
+IndiGo's share rose from 63.6% in January to 66.2% in October (+2.6 pts).
+Akasa Air gained 1.9 pts. SpiceJet fell from 3.9% to 1.0%, and Air India Group lost 2.0 pts.
+
+**Traffic dipped mid-year and recovered.**
+Passengers fell 12.5% in June and 10.9% in July, then grew 12.5% in October to 133 lakh.
+
+**Planes are fairly full, but slightly less so in October.**
+The passenger-weighted load factor was 80.2% in October, down 0.8 pts from September.
+Akasa Air had the highest load factor (90.8%).
+
+**Complaints dropped sharply after Q1.**
+Complaints per 10,000 passengers fell from 6.01 in January to about 2 from May onwards (2.04 in October).
+
+**SpiceJet's operations are the weakest.**
+In October, SpiceJet's on-time performance was 19.3% and 18% of its flights were cancelled.
+
+## Data quality notes
+
+- DGCA's April 2026 report shows passenger lakhs in the "complaints per 10,000" column
+  (e.g. IndiGo 89.8 instead of ~1.4). I calculate the rate myself from complaints and passengers.
+- The April PDF has a different layout, so table labels and numbers sit at different heights.
+  The extractor uses a line tolerance to read it correctly.
+- Every KPI on the dashboard was cross-checked against the SQL warehouse (`sql/analysis.sql`).
+- 
+
+## How it was built
+
+See the step-by-step [build log](docs/build_log.md) for the pipeline, checks and design decisions.
 
 ## Author
 
-Anjali Mishra · B.Tech CSE (Data Science), UPES 2026 · [LinkedIn](https://www.linkedin.com/in/anjali-mishra-386323281)
+**Anjali Mishra**
+B.Tech CSE (Data Science), UPES, 2026
+
+- GitHub: [AnjaliiMishra](https://github.com/AnjaliiMishra)
+- LinkedIn: [your-linkedin](https://www.linkedin.com/in/your-linkedin-id)
+- Email: anj121704@gmail.com
+
+Open to Data Analyst / BI Analyst roles.
