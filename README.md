@@ -143,4 +143,5 @@ See the step-by-step [build log](docs/build_log.md) for the pipeline, checks and
 B.Tech CSE (Data Science), UPES, 2026
 
 - GitHub: [AnjaliiMishra](https://github.com/AnjaliiMishra)
+- LinkedIn: [Anjali Mishra](https://www.linkedin.com/in/your-full-id/)
 - Email: anj121704@gmail.com
