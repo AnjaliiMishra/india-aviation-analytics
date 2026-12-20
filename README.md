@@ -73,7 +73,8 @@ This is a trend-only model on 10 months of data, so it can't capture seasonal pe
 - The April PDF has a different layout, so table labels and numbers sit at different heights.
   The extractor uses a line tolerance to read it correctly.
 - Every KPI on the dashboard was cross-checked against the SQL warehouse (`sql/analysis.sql`).
-- 
+
+
 
 ## How it was built
 
