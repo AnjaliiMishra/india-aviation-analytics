@@ -224,3 +224,6 @@ __marimo__/
 
 data/raw/
 data/aviation.db
+# Tableau temp/backup files
+*.twbr
+~*
