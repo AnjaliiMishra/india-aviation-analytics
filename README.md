@@ -18,9 +18,23 @@ This project answers: **Which airlines are winning domestic passengers, is their
 - Data dictionary for every table and column (`docs/data_dictionary.md`)
 - Key findings with business recommendations
 
-## Dashboard
+
+
+## Dashboards
+
+**Live (interactive):** [India Domestic Aviation on Tableau Public](https://public.tableau.com/app/profile/anjali.mishra2889/viz/india_aviation/MarketOverview)
+
+### Market Overview
 
 ![Market Overview dashboard](docs/images/market_overview.png)
+
+### Operations
+
+![Operations dashboard](docs/images/operations.png)
+
+### Outlook
+
+![Outlook dashboard](docs/images/outlook.png)
 
 ## Key findings (Jan–Oct 2026)
 
@@ -40,6 +54,17 @@ Complaints per 10,000 passengers fell from 6.01 in January to about 2 from May o
 
 **SpiceJet's operations are the weakest.**
 In October, SpiceJet's on-time performance was 19.3% and 18% of its flights were cancelled.
+
+
+
+**Alliance Air draws far more complaints than anyone else.**
+In October it had 110 complaints per 10,000 passengers, 17 times SpiceJet (6.4). The figure matches DGCA's own published rate.
+
+**Traffic is forecast to ease over the next six months.**
+A damped-trend forecast puts monthly passengers at about 110–120 lakh until April 2027, with a wide range (69–151 lakh by April).
+This is a trend-only model on 10 months of data, so it can't capture seasonal peaks yet.
+
+
 
 ## Data quality notes
 
