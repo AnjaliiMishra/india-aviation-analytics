@@ -63,6 +63,11 @@ The figure matches DGCA's own published rate.
 A damped-trend forecast puts monthly passengers at about 110–120 lakh until April 2027, with a wide range (69–151 lakh by April).
 This is a trend-only model on 10 months of data, so it can't capture seasonal peaks yet.
 
+**Faster-growing airlines have better, not worse, service.**
+IndiGo and Akasa Air gained share while running on time about 86% of the time with under 1% cancellations.
+SpiceJet lost the most share and had the worst reliability (19% on time, 18% cancelled).
+With only five airlines reporting OTP, this is a pattern, not proof of cause.
+
 ## Recommendations
 
 - **Treat SpiceJet's reliability as the main risk to its remaining share.** With OTP at 19% and cancellations at 18%,
