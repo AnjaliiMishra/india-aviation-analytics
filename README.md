@@ -3,6 +3,8 @@
 End-to-end analysis of India's domestic airline market using DGCA's monthly traffic reports (Jan–Oct 2026):
 a Python data pipeline, a SQL warehouse, statistical analysis and three Tableau dashboards.
 
+**Full report (PDF):** [India Aviation Analytics Report](reports/India_Aviation_Analytics_Report.pdf)
+
 **Live dashboards:** [India Domestic Aviation on Tableau Public](https://public.tableau.com/app/profile/anjali.mishra2889/viz/india_aviation/MarketOverview)
 
 ## Business question
@@ -103,7 +105,8 @@ india-aviation-analytics/
 ├── sql/
 │   ├── schema.sql           # tables and views
 │   └── analysis.sql         # 10 business queries
-├── dashboards/              # Tableau workbook + CSVs it uses
+├── dashboards/
+├── reports/                 # full analysis report (PDF)# Tableau workbook + CSVs it uses
 └── docs/
     ├── requirements.md      # business questions and KPI definitions
     ├── build_log.md         # how the project was built, step by step
@@ -143,5 +146,5 @@ See the step-by-step [build log](docs/build_log.md) for the pipeline, checks and
 B.Tech CSE (Data Science), UPES, 2026
 
 - GitHub: [AnjaliiMishra](https://github.com/AnjaliiMishra)
-- LinkedIn: [Anjali Mishra](https://www.linkedin.com/in/your-full-id/)
 - Email: anj121704@gmail.com
+- LinkedIn: [Anjali Mishra](https://www.linkedin.com/in/your-full-id/)
